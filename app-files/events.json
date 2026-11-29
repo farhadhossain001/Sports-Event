@@ -1,6 +1,6 @@
 [
   {
-    "id": "imported-1795917134647-0",
+    "id": "imported-1795945903505-0",
     "matchName": "2nd Test India vs New Zealand",
     "sportType": "Cricket",
     "league": "Ind vs Nz",
@@ -15,23 +15,13 @@
     "streams": [
       {
         "name": "Server 1",
-        "url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-INDNZ/master.m3u8?hdnea=exp=1795965186~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=6ff5022463359fda88c68e669cb0c141d70b0c9076f3cbc1fc6dd170e758372f",
-        "isPrimary": true
-      },
-      {
-        "name": "Server 2",
         "url": "http://193.47.62.41/hls/viii.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-        "isPrimary": false
-      },
-      {
-        "name": "Server 3",
-        "url": "https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/xvlzg8gwhv/out/v1/20075dc33ebb454f9faf918a67a4d7f4/cenc.mpd|drmScheme=clearkey&drmLicense=28fafa9deef54ae5492c4bacec4323e3:34ccd3400fc55f457c135d10d1fa2124",
-        "isPrimary": false
+        "isPrimary": true
       }
     ]
   },
   {
-    "id": "imported-1795917134647-1",
+    "id": "imported-1795945903505-1",
     "matchName": "International League T20 ILT20",
     "sportType": "Cricket",
     "league": "T20 League",
@@ -52,7 +42,7 @@
     ]
   },
   {
-    "id": "imported-1795917134647-2",
+    "id": "imported-1795945903505-2",
     "matchName": "Asia Cup Rising Stars",
     "sportType": "Cricket",
     "league": "Asia Cup",
@@ -66,14 +56,14 @@
     "link": "",
     "streams": [
       {
-        "name": "FREEFLIX",
-        "url": "https://github.com/farhad-iptv/app-link/raw/refs/heads/main/FREEFLIX-extended.mp4",
+        "name": "Server 1",
+        "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/djwe6cwk1a/out/v1/b0b35ef9835b4a27a6139d9ff1e767ab/cenc.mpd|drmScheme=clearkey&drmLicense=cbcc2465ade5919a6cbefaf47da4007f:1ca03cfc98b6f57369be83fa93a47906",
         "isPrimary": true
       }
     ]
   },
   {
-    "id": "imported-1795917134647-3",
+    "id": "imported-1795945903505-3",
     "matchName": "4th T20 England vs Australia",
     "sportType": "Cricket",
     "league": "Australia vs England",
@@ -87,14 +77,19 @@
     "link": "",
     "streams": [
       {
-        "name": "FREEFLIX",
-        "url": "https://github.com/farhad-iptv/app-link/raw/refs/heads/main/FREEFLIX-extended.mp4",
+        "name": "Server 1",
+        "url": "http://193.47.62.41/hls/viii.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
         "isPrimary": true
+      },
+      {
+        "name": "Server 2",
+        "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/tpzkpamepv/out/v1/8d3f27b29c74424380591354d7826e51/cenc.mpd|drmScheme=clearkey&drmLicense=f0bce3c51ad31363f1da724db1735f6d:eaf88e8f6db5f7de84ef388339fcbf30",
+        "isPrimary": false
       }
     ]
   },
   {
-    "id": "imported-1795917134647-4",
+    "id": "imported-1795945903505-4",
     "matchName": "1st ODI Bangladesh vs South Africa",
     "sportType": "Cricket",
     "league": "Ban vs Sa",
