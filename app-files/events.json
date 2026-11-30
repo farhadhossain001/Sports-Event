@@ -1,6 +1,6 @@
 [
   {
-    "id": "imported-1795977061731-0",
+    "id": "imported-1795999700550-0",
     "matchName": "2nd Test India vs New Zealand",
     "sportType": "Cricket",
     "league": "Ind vs Nz",
@@ -15,13 +15,23 @@
     "streams": [
       {
         "name": "Server 1",
-        "url": "http://193.47.62.41/hls/viii.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+        "url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-INDNZ/master.m3u8?hdnea=exp=1796048013~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=c28b735210dd06cd8907776e7398ec8254a2f0889fff14177511014c430d2096",
         "isPrimary": true
+      },
+      {
+        "name": "Server 2",
+        "url": "http://193.47.62.41/hls/viii.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+        "isPrimary": false
+      },
+      {
+        "name": "Server 3",
+        "url": "https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/lh8ttkfw9o/out/v1/541944e02297413c8df5241fadc939ec/cenc.mpd|drmScheme=clearkey&drmLicense=bc9a3702a01b3be164436b8954a2fbbb:2416a00c47bd045286c8592295865bd7",
+        "isPrimary": false
       }
     ]
   },
   {
-    "id": "imported-1795977061731-1",
+    "id": "imported-1795999700550-1",
     "matchName": "International League T20 ILT20",
     "sportType": "Cricket",
     "league": "T20 League",
@@ -42,28 +52,7 @@
     ]
   },
   {
-    "id": "imported-1795977061731-2",
-    "matchName": "Asia Cup Rising Stars",
-    "sportType": "Cricket",
-    "league": "Asia Cup",
-    "homeTeamName": "Asia Cup Rising Stars",
-    "homeTeamLogo": "https://cdn.img4every1.org/team/asia-cup-rising-stars/logo.webp",
-    "awayTeamName": "Asia Cup",
-    "awayTeamLogo": "https://cdn.img4every1.org/team/asia-cup/logo.webp",
-    "isLive": true,
-    "isHot": false,
-    "startTime": "12:00 PM 29/11/2026",
-    "link": "",
-    "streams": [
-      {
-        "name": "Server 1",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/djwe6cwk1a/out/v1/b0b35ef9835b4a27a6139d9ff1e767ab/cenc.mpd|drmScheme=clearkey&drmLicense=cbcc2465ade5919a6cbefaf47da4007f:1ca03cfc98b6f57369be83fa93a47906",
-        "isPrimary": true
-      }
-    ]
-  },
-  {
-    "id": "imported-1795977061731-3",
+    "id": "imported-1795999700550-2",
     "matchName": "1st ODI Bangladesh vs South Africa",
     "sportType": "Cricket",
     "league": "Ban vs Sa",
