@@ -1,6 +1,6 @@
 [
   {
-    "id": "imported-1796796769805-0",
+    "id": "imported-1796850381035-0",
     "matchName": "International League T20 ILT20",
     "sportType": "Cricket",
     "league": "T20 League",
@@ -21,7 +21,7 @@
     ]
   },
   {
-    "id": "imported-1796796769805-1",
+    "id": "imported-1796850381035-1",
     "matchName": "1st Test Australia vs New Zealand",
     "sportType": "Cricket",
     "league": "Aus vs Nz",
@@ -29,25 +29,20 @@
     "homeTeamLogo": "https://cdn.img4every1.org/team/australia/logo.webp",
     "awayTeamName": "New Zealand",
     "awayTeamLogo": "https://cdn.img4every1.org/team/new-zealand/logo.webp",
-    "isLive": false,
+    "isLive": true,
     "isHot": false,
     "startTime": "08:20 AM 09/12/2026",
     "link": "",
     "streams": [
       {
-        "name": "Server 1",
-        "url": "http://193.47.62.41/hls/A333Q.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+        "name": "FREEFLIX",
+        "url": "https://github.com/farhad-iptv/app-link/raw/refs/heads/main/FREEFLIX-extended.mp4",
         "isPrimary": true
-      },
-      {
-        "name": "Server 2",
-        "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/fgyds2cly3/out/v1/9bd077afd13c438e86f9f307e397421b/cenc.mpd|drmScheme=clearkey&drmLicense=251803d9deaf5c4123911807d4fc6107:a0260ef0aef28fd9caa4e5f694208e4f",
-        "isPrimary": false
       }
     ]
   },
   {
-    "id": "imported-1796796769805-2",
+    "id": "imported-1796850381035-2",
     "matchName": "1st T20 Bangladesh vs South Africa",
     "sportType": "Cricket",
     "league": "Ban vs Sa",
