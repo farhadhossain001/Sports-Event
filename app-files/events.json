@@ -1,6 +1,6 @@
 [
   {
-    "id": "imported-1797015647158-0",
+    "id": "imported-1797070012221-0",
     "matchName": "1st Test Australia vs New Zealand",
     "sportType": "Cricket",
     "league": "Aus vs Nz",
@@ -15,13 +15,18 @@
     "streams": [
       {
         "name": "Server 1",
-        "url": "http://193.47.62.41/hls/A333Q.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+        "url": "http://193.47.62.44/hls/kyyyAA.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
         "isPrimary": true
+      },
+      {
+        "name": "Server 2",
+        "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/8gfas3te2c/out/v1/fc1de361aa494438ba0c7c2e7ac5940c/cenc.mpd|drmScheme=clearkey&drmLicense=99feff61749af782f0a2e7a046520f16:672fe035fb77c964a088c33ca0cc9171",
+        "isPrimary": false
       }
     ]
   },
   {
-    "id": "imported-1797015647158-1",
+    "id": "imported-1797070012221-1",
     "matchName": "International League T20 ILT20",
     "sportType": "Cricket",
     "league": "T20 League",
@@ -31,7 +36,7 @@
     "awayTeamLogo": "https://cdn.img4every1.org/team/t20-league/logo.webp",
     "isLive": true,
     "isHot": false,
-    "startTime": "08:30 PM 10/12/2026",
+    "startTime": "08:30 PM 11/12/2026",
     "link": "",
     "streams": [
       {
@@ -42,7 +47,28 @@
     ]
   },
   {
-    "id": "imported-1797015647158-2",
+    "id": "imported-1797070012221-2",
+    "matchName": "Nepal vs Jersey",
+    "sportType": "Cricket",
+    "league": "ODI Match",
+    "homeTeamName": "Nepal",
+    "homeTeamLogo": "https://cdn.img4every1.org/team/nepal/logo.webp",
+    "awayTeamName": "Jersey",
+    "awayTeamLogo": "https://cdn.img4every1.org/team/jersey/logo.webp",
+    "isLive": true,
+    "isHot": false,
+    "startTime": "09:15 AM 12/12/2026",
+    "link": "",
+    "streams": [
+      {
+        "name": "FREEFLIX",
+        "url": "https://github.com/farhad-iptv/app-link/raw/refs/heads/main/FREEFLIX-extended.mp4",
+        "isPrimary": true
+      }
+    ]
+  },
+  {
+    "id": "imported-1797070012221-3",
     "matchName": "Big Bash League BBL 2026-27",
     "sportType": "Cricket",
     "league": "Big Bash League",
@@ -50,7 +76,7 @@
     "homeTeamLogo": "https://cdn.img4every1.org/team/big-bash-league-bbl-2026-27/logo.webp",
     "awayTeamName": "Big Bash League",
     "awayTeamLogo": "https://cdn.img4every1.org/team/big-bash-league/logo.webp",
-    "isLive": false,
+    "isLive": true,
     "isHot": false,
     "startTime": "03:00 PM 12/12/2026",
     "link": "",
@@ -63,7 +89,7 @@
     ]
   },
   {
-    "id": "imported-1797015647158-3",
+    "id": "imported-1797070012221-4",
     "matchName": "2nd T20 Bangladesh vs South Africa",
     "sportType": "Cricket",
     "league": "Ban vs Sa",
@@ -84,7 +110,7 @@
     ]
   },
   {
-    "id": "imported-1797015647158-4",
+    "id": "imported-1797070012221-5",
     "matchName": "1st ODI India vs Sri Lanka",
     "sportType": "Cricket",
     "league": "Ind vs Sl",
@@ -105,7 +131,7 @@
     ]
   },
   {
-    "id": "imported-1797015647158-5",
+    "id": "imported-1797070012221-6",
     "matchName": "3rd T20 Bangladesh vs South Africa",
     "sportType": "Cricket",
     "league": "Ban vs Sa",
