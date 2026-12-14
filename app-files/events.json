@@ -1,27 +1,6 @@
 [
   {
-    "id": "imported-1797177105498-0",
-    "matchName": "1st Test Australia vs New Zealand",
-    "sportType": "Cricket",
-    "league": "Aus vs Nz",
-    "homeTeamName": "Australia",
-    "homeTeamLogo": "https://cdn.img4every1.org/team/australia/logo.webp",
-    "awayTeamName": "New Zealand",
-    "awayTeamLogo": "https://cdn.img4every1.org/team/new-zealand/logo.webp",
-    "isLive": true,
-    "isHot": false,
-    "startTime": "08:20 AM 09/12/2026",
-    "link": "",
-    "streams": [
-      {
-        "name": "Server 1",
-        "url": "http://193.47.62.44/hls/kyyyAA.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-        "isPrimary": true
-      }
-    ]
-  },
-  {
-    "id": "imported-1797177105498-1",
+    "id": "imported-1797228253114-0",
     "matchName": "International League T20 ILT20",
     "sportType": "Cricket",
     "league": "T20 League",
@@ -42,7 +21,7 @@
     ]
   },
   {
-    "id": "imported-1797177105498-2",
+    "id": "imported-1797228253114-1",
     "matchName": "Big Bash League BBL 2026-27",
     "sportType": "Cricket",
     "league": "Big Bash League",
@@ -63,8 +42,29 @@
     ]
   },
   {
-    "id": "imported-1797177105498-3",
-    "matchName": "1st ODI India vs Sri Lanka",
+    "id": "imported-1797228253114-2",
+    "matchName": "Nepal vs Canada",
+    "sportType": "Cricket",
+    "league": "ODI Match",
+    "homeTeamName": "Nepal",
+    "homeTeamLogo": "https://cdn.img4every1.org/team/nepal/logo.webp",
+    "awayTeamName": "Canada",
+    "awayTeamLogo": "https://cdn.img4every1.org/team/canada/logo.webp",
+    "isLive": false,
+    "isHot": false,
+    "startTime": "09:15 AM 14/12/2026",
+    "link": "",
+    "streams": [
+      {
+        "name": "FREEFLIX",
+        "url": "https://github.com/farhad-iptv/app-link/raw/refs/heads/main/FREEFLIX-extended.mp4",
+        "isPrimary": true
+      }
+    ]
+  },
+  {
+    "id": "imported-1797228253114-3",
+    "matchName": "2nd ODI India vs Sri Lanka",
     "sportType": "Cricket",
     "league": "Ind vs Sl",
     "homeTeamName": "India",
@@ -73,43 +73,33 @@
     "awayTeamLogo": "https://cdn.img4every1.org/team/sri-lanka/logo.webp",
     "isLive": false,
     "isHot": false,
-    "startTime": "02:30 PM 13/12/2026",
+    "startTime": "02:30 PM 16/12/2026",
     "link": "",
     "streams": [
       {
-        "name": "Server 1",
-        "url": "http://193.47.62.44/hls/K111AAQQQQQA.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+        "name": "FREEFLIX",
+        "url": "https://github.com/farhad-iptv/app-link/raw/refs/heads/main/FREEFLIX-extended.mp4",
         "isPrimary": true
-      },
-      {
-        "name": "Server 2",
-        "url": "http://193.47.62.50/hls/K888AAAAQ.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-        "isPrimary": false
-      },
-      {
-        "name": "Server 3",
-        "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ossytny5ts/out/v1/d59b4d7fa39d4952b045486fdc1ead73/cenc.mpd|drmScheme=clearkey&drmLicense=4722382c52d4e27c56a0c59583d71573:90174c2428c052854108140800fb7db0",
-        "isPrimary": false
       }
     ]
   },
   {
-    "id": "imported-1797177105498-4",
-    "matchName": "3rd T20 Bangladesh vs South Africa",
+    "id": "imported-1797228253114-4",
+    "matchName": "3rd ODI India vs Sri Lanka",
     "sportType": "Cricket",
-    "league": "Ban vs Sa",
-    "homeTeamName": "Bangladesh",
-    "homeTeamLogo": "https://cdn.img4every1.org/team/bangladesh/logo.webp",
-    "awayTeamName": "South Africa",
-    "awayTeamLogo": "https://cdn.img4every1.org/team/south-africa/logo.webp",
+    "league": "Ind vs Sl",
+    "homeTeamName": "India",
+    "homeTeamLogo": "https://cdn.img4every1.org/team/india/logo.webp",
+    "awayTeamName": "Sri Lanka",
+    "awayTeamLogo": "https://cdn.img4every1.org/team/sri-lanka/logo.webp",
     "isLive": false,
     "isHot": false,
-    "startTime": "10:00 PM 13/12/2026",
+    "startTime": "02:30 PM 19/12/2026",
     "link": "",
     "streams": [
       {
-        "name": "Server 1",
-        "url": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/vype8najlg/out/v1/d1e027c65e4f46179657be9ca1b4f226/cenc.mpd|drmScheme=clearkey&drmLicense=5c7aff210baa06dd6d09ddc23179b2dd:f9a6307900db24e9583c24668b5c263e",
+        "name": "FREEFLIX",
+        "url": "https://github.com/farhad-iptv/app-link/raw/refs/heads/main/FREEFLIX-extended.mp4",
         "isPrimary": true
       }
     ]
