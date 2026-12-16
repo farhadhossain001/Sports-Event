@@ -1,6 +1,6 @@
 [
   {
-    "id": "imported-1797413137608-0",
+    "id": "imported-1797449663650-0",
     "matchName": "IPL 2027 Auction",
     "sportType": "Cricket",
     "league": "Indian Premier League",
@@ -14,14 +14,14 @@
     "link": "",
     "streams": [
       {
-        "name": "Server 1",
-        "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zuakwsymhm/out/v1/199c1439e02245b8a27c80d8b94814a7/cenc.mpd|drmScheme=clearkey&drmLicense=cd502992984f0196acf899b6979489c9:ea0e1fe8b328277c5db17d6008b697a7",
+        "name": "FREEFLIX",
+        "url": "https://github.com/farhad-iptv/app-link/raw/refs/heads/main/FREEFLIX-extended.mp4",
         "isPrimary": true
       }
     ]
   },
   {
-    "id": "imported-1797413137608-1",
+    "id": "imported-1797449663650-1",
     "matchName": "Big Bash League BBL 2026-27",
     "sportType": "Cricket",
     "league": "Big Bash League",
@@ -42,7 +42,7 @@
     ]
   },
   {
-    "id": "imported-1797413137608-2",
+    "id": "imported-1797449663650-2",
     "matchName": "2nd ODI India vs Sri Lanka",
     "sportType": "Cricket",
     "league": "Ind vs Sl",
@@ -57,13 +57,18 @@
     "streams": [
       {
         "name": "Server 1",
-        "url": "https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/uu8psuukri/out/v1/3f49afb735084e47adc933283daa82d3/cenc.mpd|drmScheme=clearkey&drmLicense=9e8636fa3d960970cb645561ad0619ce:8f547fc07e4ecf4a20531ba44bb25d11",
+        "url": "http://193.47.62.59/hls/AAAAqq.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
         "isPrimary": true
+      },
+      {
+        "name": "Server 2",
+        "url": "http://193.47.62.41/hls/JRRRAAAAAQ.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+        "isPrimary": false
       }
     ]
   },
   {
-    "id": "imported-1797413137608-3",
+    "id": "imported-1797449663650-3",
     "matchName": "International League T20 ILT20",
     "sportType": "Cricket",
     "league": "T20 League",
@@ -84,7 +89,7 @@
     ]
   },
   {
-    "id": "imported-1797413137608-4",
+    "id": "imported-1797449663650-4",
     "matchName": "2nd Test Match Australia vs New Zealand",
     "sportType": "Cricket",
     "league": "Aus vs Nz",
@@ -105,7 +110,7 @@
     ]
   },
   {
-    "id": "imported-1797413137608-5",
+    "id": "imported-1797449663650-5",
     "matchName": "England vs South Africa 1st Test",
     "sportType": "Cricket",
     "league": "Eng vs Sa",
@@ -126,7 +131,7 @@
     ]
   },
   {
-    "id": "imported-1797413137608-6",
+    "id": "imported-1797449663650-6",
     "matchName": "3rd ODI India vs Sri Lanka",
     "sportType": "Cricket",
     "league": "Ind vs Sl",
@@ -141,8 +146,13 @@
     "streams": [
       {
         "name": "Server 1",
-        "url": "https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/uu8psuukri/out/v1/3f49afb735084e47adc933283daa82d3/cenc.mpd|drmScheme=clearkey&drmLicense=9e8636fa3d960970cb645561ad0619ce:8f547fc07e4ecf4a20531ba44bb25d11",
+        "url": "http://193.47.62.59/hls/AAAAqq.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
         "isPrimary": true
+      },
+      {
+        "name": "Server 2",
+        "url": "http://193.47.62.41/hls/JRRRAAAAAQ.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+        "isPrimary": false
       }
     ]
   }
